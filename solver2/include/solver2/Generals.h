@@ -1,7 +1,5 @@
 #pragma once
 
-#pragma once
-
 #if ! defined(SOLVER_USES_PROXY_TYPES)
 
 #pragma warning(push)
